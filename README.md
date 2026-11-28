@@ -242,5 +242,5 @@ Users should independently verify organisations and avoid sharing sensitive info
 
 ---
 
-**Developed by:** Fulber Renika C R  
-**GitHub:** https://github.com/FulberRenika
+**Developed by:** Fulber Renika C R & Avantikaa Balamurali
+**GitHub:** https://github.com/FulberRenika | https://github.com/avantikaab1507
